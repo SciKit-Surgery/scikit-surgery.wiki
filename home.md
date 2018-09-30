@@ -39,6 +39,11 @@ This is the home page of the wiki.
  * Calibrated video view
  * Stereo visualisation
 
+### Guidance Utilities
+
+ * Coordinate System Conversion - imaging, tracking, physical, Cartesian, polar
+ * Triangulated Surface Manipulation - smoothing, simplify, intersection with planes
+ * Image Re-sampling - non-orthogonal slicing
 
 
 
