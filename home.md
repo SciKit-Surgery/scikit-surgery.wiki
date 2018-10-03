@@ -4,6 +4,13 @@ This is the home page of the wiki.
 
 ## Requirements
 
+### Integrations
+
+While there are advantages to having all code in one address space, or avoiding unnecessary network activity, there will also be use cases, where we just use other platforms to grab data.
+
+ * Use PLUS if PLUS supports any device out of the box, stream to SNAPPY via OpenIGTLink
+ # Use ROS if ROS supports devices out of the box, ROS has an OpenIGTLink bridge, or we parse ROS messages
+
 ### Data Capture
 
  * USB3 video
