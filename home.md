@@ -9,7 +9,7 @@ This is the home page of the wiki.
  * Use PLUS if PLUS supports any device out of the box, stream to SNAPPY via OpenIGTLink
  * Use ROS if ROS supports devices out of the box, ROS has an OpenIGTLink bridge, or we parse ROS messages
 
-So, if we use ROS or PLUS as data-sources, then we can easily receive images/tracking via the network. This is good for code modularity, but is more fiddly to launch. There will be cases where we want a single application to just run, or need everything in the same memory space. 
+So, if we use ROS or PLUS as data-sources, then we can easily receive images/tracking via the network. This is good for code modularity, but is more fiddly to launch. There will be cases where we want a single application to just run, or need everything in the same memory space, or for performance reasons we code our own python module. So, the packages below will still be needed in some way.
 
 ### Data Capture
 
