@@ -2,6 +2,23 @@
 
 This is the home page of the wiki.
 
+##Applications. 
+It makes sense to think about what user applications SNAPPY might be used for, so we can try and answer "What does SNAPPY do?"
+ - SmartLIverSurgery
+ - ardavin
+ - Public engagement demo (BARD)
+ - endo US
+ - please add more
+
+##Alternatives
+Many labs have done some sort of platform, so let's list some alternatives and think about why they do / don't meet our requirements. i.e. "What does SNAPPY do that nothing else does?"
+
+- NifTK
+- MITK
+- PLUS
+- jhu-cisst/cisst
+- etc
+
 ## Requirements
 
 ### Integrations
