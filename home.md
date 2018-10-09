@@ -2,6 +2,10 @@
 
 This is the home page of the wiki.
 
+## Aim 
+
+Support the translation of research to clinic within WEISS.
+
 ## Applications. 
 
 It makes sense to think about what user applications SNAPPY might be used for, so we can try and answer "What does SNAPPY do?"
