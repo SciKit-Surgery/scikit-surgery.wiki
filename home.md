@@ -23,6 +23,7 @@ Many labs have done some sort of platform, so let's list some alternatives and t
 - MITK
 - PLUS
 - jhu-cisst/cisst
+- CamiTK
 - etc
 
 ## Requirements
