@@ -77,5 +77,6 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
  * Triangulated Surface Manipulation - smoothing, simplify, intersection with planes
  * Image Re-sampling - non-orthogonal slicing
 
+[References](./References) 
 
 
