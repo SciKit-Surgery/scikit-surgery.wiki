@@ -25,6 +25,7 @@ Many labs have done some sort of platform, so let's list some alternatives and t
 - jhu-cisst/cisst
 - CamiTK
 - SlicerIGT
+- IGSTK
 - etc
 
 ## Requirements
