@@ -21,12 +21,13 @@ Many labs have done some sort of platform, so let's list some alternatives and t
 
 - NifTK
 - MITK
-- PLUS
-- jhu-cisst/cisst
 - CamiTK
-- SlicerIGT
-- IGSTK
-- etc
+- PLUS
+- SlicerIGT (lots of work with PLUS, Gabor Fichtinger et al)
+- IGSTK (Cleary et al. obsolete)
+- CUSTUSX (Trondheim)
+- IBIS (Montreal)
+- jhu-cisst/cisst
 
 ## Requirements
 
