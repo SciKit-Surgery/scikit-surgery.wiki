@@ -4,7 +4,8 @@
 [Open-source platforms for navigated image-guided interventions](https://doi.org/10.1016/j.media.2016.06.011 "Sliver IGT plus PLUS, together with a review of other stuff")
 
 ## Other Platforms
-[CustusX] (https://doi.org/10.1007/s11548-015-1292-0 "Ultrasound navigation platform")
 
-[IBIS] (https://doi.org/10.1007/s11548-016-1478-0 "Image guided neurosurgery")
+[CustusX](https://doi.org/10.1007/s11548-015-1292-0 "Ultrasound navigation platform")
+
+[IBIS](https://doi.org/10.1007/s11548-016-1478-0 "Image guided neurosurgery")
 
