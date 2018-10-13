@@ -1,6 +1,10 @@
 # Actions
 
-Stored as Issues, across multiple software repositories.
+Stored as Issues, across multiple software repositories. 
+
+* [Tom Dowrick](https://weisslab.cs.ucl.ac.uk/dashboard/issues?state=opened&utf8=%E2%9C%93&assignee_id=49),
+* [Steve Thompson](https://weisslab.cs.ucl.ac.uk/dashboard/issues?state=opened&utf8=%E2%9C%93&assignee_id=75)
+* [Matt Clarkson](https://weisslab.cs.ucl.ac.uk/dashboard/issues?assignee_id=12)
 
 # Decisions
 
