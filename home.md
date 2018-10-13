@@ -6,7 +6,11 @@ This is the home page of the wiki.
 
 Support the translation of research to clinic within WEISS.
 
-## Applications. 
+## Minutes
+
+[Decisions made at weekly meetings](Decisions).
+
+## Applications 
 
 It makes sense to think about what user applications SNAPPY might be used for, so we can try and answer "What does SNAPPY do?"
  - SmartLIverSurgery
