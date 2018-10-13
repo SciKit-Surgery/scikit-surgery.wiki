@@ -8,7 +8,7 @@ Support the translation of research to clinic within WEISS.
 
 ## Minutes
 
-[Decisions made at weekly meetings](Decisions).
+[Minutes from weekly meetings](Decisions).
 
 ## Applications 
 
