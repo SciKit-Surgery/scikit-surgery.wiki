@@ -16,4 +16,16 @@ Stored as Issues, across multiple software repositories.
 
 | Date | Question |
 | ------ | ---------- |
-| 11/10/2018 | General preference for packages prefixed with scikit, but looking at [this](https://github.com/pv/scikit-example), it may be incompatible with our [PythonTemplate](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate). | 
+| 11/10/2018 | General preference for packages prefixed with scikit, but looking at [this](https://github.com/pv/scikit-example), it may be incompatible with our [PythonTemplate](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate). Prefix of weiss or weisskit is good for sponsors, but doesn't tell users what it does. What about:
+
+* scikit-surgery
+* scikit-surgeryvideo
+* scikit-surgeryimage
+* scikit-surgerytracking
+* scikit-surgerytransforms
+* scikit-surgeryvisualisation
+* scikit-surgerygui
+
+Then apps can call these as appropriate and be called whatever they like.
+
+| 
