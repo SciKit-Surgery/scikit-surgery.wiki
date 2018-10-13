@@ -26,4 +26,4 @@ So far we have a general preference for packages prefixed with scikit, but looki
 * scikit-surgeryvisualisation
 * scikit-surgerygui
 ```
-Then apps can call these as appropriate and be called whatever they like.
+or substitute surgery for cas or igi. Then apps can call these as appropriate and be called whatever they like.
