@@ -13,7 +13,8 @@ Support the translation of research to clinic within WEISS.
 ## Applications 
 
 It makes sense to think about what user applications SNAPPY might be used for, so we can try and answer "What does SNAPPY do?"
- - SmartLIverSurgery
+
+ - SmartLiverSurgery
  - ardavin
  - Public engagement demo (BARD)
  - endo US
@@ -44,13 +45,15 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 
 ### Data Capture
 
- * USB3 video
- * NDI Spectra, Veiga, Auora
- * Atracsys
- * NDI Certus
- * BK 5000
- * Ultrasonix
- * Buffering
+| Feature | Notes |
+| ------- | ----- |
+| USB3 video | Base on opencv-python |
+| NDI Spectra, Veiga, Auora | |
+| Atracsys | Python wrapping C++ |
+| NDI Certus | Obsolete? |
+| BK 5000 | Network based? Pure python? |
+| Ultrasonix | Python wrapping C++ library, 32 bit only. |
+| Buffering | |
 
 ### Algorithms
 
@@ -76,6 +79,12 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
  * Image plane in 3D space, e.g. ultrasound
  * Calibrated video view
  * Stereo visualisation
+
+### Configuration
+
+Its difficult to be fiddling with config params in the operating room. You might not have a keyboard to hand, or you might be using a touchscreen. What about just starting an app via a pre-configured config file.
+
+ * YAML file format
 
 ### Guidance Utilities
 
