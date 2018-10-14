@@ -18,17 +18,31 @@ Stored as Issues, across multiple software repositories.
 
 So far we have a general preference for packages prefixed with scikit, but looking at [this](https://github.com/pv/scikit-example), it may be incompatible with our [PythonTemplate](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate). Prefix of weiss or weisskit is good for sponsors, but doesn't tell users what it does. What about
 ```
-* scikit-surgery
-* scikit-surgeryalgorithms
-* scikit-surgeryvideo
-* scikit-surgeryimage
-* scikit-surgerytracking
-* scikit-surgerytransforms
-* scikit-surgeryvisualisation
-* scikit-surgerygui
+scikit-surgery/surgery/
+scikit-surgeryalgorithms/surgery/algorithms
+scikit-surgeryvideo/surgery/video
+scikit-surgeryimage/surgery/image
+scikit-surgerytransforms/surgery/transforms
+scikit-surgeryvisualisation/surgery/visualisation
+scikit-surgerygui/surgery/gui
 ```
-or substitute 'cas' or 'igi' for 'surgery'. Then apps can call these as appropriate and be called whatever they like.
+or substitute 'cas' or 'igi' for 'surgery', but again 'surgery' will inform other people on the web what its for better than 'cas' or 'igi'. Then apps can call these as appropriate and be called whatever they like, and owned by whomever they like.
 
 ## One Package?
 
-Should the list of above packages just be one package with many modules?
+Should the list of above packages just be one package with many modules? We could have a package called 'scikit-surgery' then modules inside like:
+```
+scikit-surgery/surgery
+scikit-surgery/surgery/algorithms
+scikit-surgery/surgery/video
+scikit-surgery/surgery/image
+scikit-surgery/surgery/transforms
+scikit-surgery/surgery/visualisation
+scikit-surgery/surgery/gui
+```
+As we are doing python, then dependency management is a bit easier than C++, as things are imported as you need them. So, if you aren't using something, its not loaded. But in this case for example, the gui module would install PySide2, the visualisation module would require VTK or matplotlib and VTK can be difficult to install. Video would require OpenCV, which may require lots of config settings, or a custom compile. 
+
+I think Ive just talked myself into separate modules, to avoid problems with compile time issues and custom settings. Image Guided Surgery can be quite difficult with all the different devices you may need, and an algorithm developer will not want to be bothered with setting everything up, as you are then moving towards the same scenario we have in C++.
+
+So, while it may look "odd" to have lots of packages registered with scikit, i think I (Matt) prefer multiple packages, each containing 1 or more modules as necessary.
+
