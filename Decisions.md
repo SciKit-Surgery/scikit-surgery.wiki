@@ -46,4 +46,3 @@ I think Ive just talked myself into separate modules, to avoid problems with com
 
 So, while it may look "odd" to have lots of packages registered with scikit, i think I (Matt) prefer multiple packages, each containing 1 or more modules as necessary.
 
-Sorry being the usual intrusive Yipeng here - at first glance, "one package" looks more pythonic (whatever it means) and clean. Hey, if we want to do something different, we need to fight against intuitions (Linus said something similar...). I agree with Matt, multiple packages are more independent, separable, compact and perhaps easier to manage for users. - oh definitely use "surgery"!
