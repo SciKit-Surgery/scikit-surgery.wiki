@@ -18,7 +18,7 @@ Stored as Issues, across multiple software repositories.
 
 So far we have a general preference for packages prefixed with scikit, but looking at [this](https://github.com/pv/scikit-example), it may be incompatible with our [PythonTemplate](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate). Prefix of weiss or weisskit is good for sponsors, but doesn't tell users what it does. What about
 ```
-scikit-surgery/surgery/
+scikit-surgerycore/surgery/core
 scikit-surgeryalgorithms/surgery/algorithms
 scikit-surgeryvideo/surgery/video
 scikit-surgeryimage/surgery/image
@@ -32,7 +32,7 @@ or substitute 'cas' or 'igi' for 'surgery', but again 'surgery' will inform othe
 
 Should the list of above packages just be one package with many modules? We could have a package called 'scikit-surgery' then modules inside like:
 ```
-scikit-surgery/surgery
+scikit-surgery/surgery/core
 scikit-surgery/surgery/algorithms
 scikit-surgery/surgery/video
 scikit-surgery/surgery/image
