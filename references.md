@@ -3,6 +3,8 @@
 
 [Open-source platforms for navigated image-guided interventions](https://doi.org/10.1016/j.media.2016.06.011 "Sliver IGT plus PLUS, together with a review of other stuff")
 
+[Software process](https://doi.org/10.1109/ISBI.2004.1398621 "Software Process from VTK/ITK")
+
 ## Other Platforms
 
 [CustusX](https://doi.org/10.1007/s11548-015-1292-0 "Ultrasound navigation platform")
