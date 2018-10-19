@@ -2,7 +2,7 @@
 
 We decided on __scikit-surgery__ as the main Project name (_`pip install skicit-surgery`_ at command line) . Convention dicates that the python package is then called __sksurgery__ (_`import sksurgery`_ in a python script).
 
-Different packages will be created, to minimise unncessary dependencies on other Python packages.
+Different packages will be created, to minimise unncessary dependencies on other Python packages. Some inital thoughts were:
 
 |                  Package                  	|                                                                                  Description                                                                                  	|
 |:-----------------------------------------:	|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|
