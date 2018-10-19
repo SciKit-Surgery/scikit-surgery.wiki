@@ -11,6 +11,7 @@ Stored as Issues, across multiple software repositories.
 | Date | Decision |
 | ------ | ---------- |
 | 11/10/2018 | Update PythonTemplate, [Issue #4](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate/issues/4), [Issue #5](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate/issues/5) |
+| 18/10/2018 | Decided on naming and package conventions [See here](naming-convention)
 
 # Questions
 
