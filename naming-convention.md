@@ -19,5 +19,5 @@ For packages which have dependencies on existing C/C++ libraries, there seem to 
 
 https://intermediate-and-advanced-software-carpentry.readthedocs.io/en/latest/c++-wrapping.html
 
-
+Some of the notes from the discussion are archived [here](DiscussionNamingConvention).
 
