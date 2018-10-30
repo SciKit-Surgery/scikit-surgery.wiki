@@ -21,7 +21,8 @@ It makes sense to think about what user applications SNAPPY might be used for, s
  - Jonathan/Remi - US guidance, neuro
 
 ##Alternative Platforms
-[Here](./alternatives) 
+
+[A list of other IGI or medical imaging platforms.](./alternatives) 
 
 ## Minimum Requirements
 
