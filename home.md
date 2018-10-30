@@ -1,10 +1,29 @@
 # Surgical NAvigation Platform with PYthon (SNAPPY)
 
-This is the home page of the wiki.
+SNAPPY is  collection of software developed by the Wellcome EPSRC Centre for Surgical Interventions and Sciences. The aim of SNAPPY software echos the aims of WEISS; to accelerate the translation of surgical research to clinical use. 
 
-## Aim 
+## Aim __S__NAPPY is __N__ot a __P__latform with __PY__thon
 
-Support the translation of research to clinic within WEISS.
+SNAPPY is not a platform in the style of many of the existing [alternative](./Alternatives) medical imaging or IGI platforms. 
+Existing surgical and medical imaging [platforms](./Alternatives) usually provide an easy way to prototype new algorithms for surgery, for example [slicer](https://doi.org/10.1016/j.media.2016.06.011) or [NifTK](https://link.springer.com/article/10.1007/s11548-014-1124-7). However when it comes time to translate the algorithm to clinic the researcher is left with a very large dependency on third party software, most of which is not used by the specific application and sometimes is of dubious quality. A typical approach at this stage is to re-engineer the software before further clinical translation, which is costly and time consuming, leading to the ["valley of death"](https://doi.org/10.1016/j.media.2016.06.018) between research and application. SNAPPY aims to avoid the valley of death by providing a well engineered collection of modular, light weight libraries and application that can be used for both research and clinical application development.
+
+By providing a well engineered collection of software libraries and suitable infrastructure, the SNAPPY platforms aims to;
+- Allow rapid prototyping of novel algorithms for the initial stage of research.
+- Support the translation of research software from bench to bedside in less than two years.
+- Support researchers in the dissemination of their research by allowing algorithms to be made widely available on standard platforms.
+
+SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SNAPPY used the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SNAPPY components can be written in any language, they must provide a python interface to allow use in an application.  
+
+## Minimum Requirements
+
+["Software process: the key to developing robust, reusable and maintainable open-source software"](https://doi.org/10.1109/ISBI.2004.1398621), explains how good software process supports the development of robust, reusable and useful software for medical applications. In line with good software process all SNAPPY software should meed the following minimum requirements.
+
+- Must provide documentation to explain what the software is expected to do and the software's intended inputs and outputs.
+- Should provide unit tests to check that the software is performing as intended. 
+- Must provide an interface to python to enable use in applications. 
+- Must be kept in a version controlled repository.
+- Must support issue tracking and bug reporting.
+- Where possible, should support all common platforms used in research (Windows, Linux, and Mac.)
 
 ## Minutes
 
@@ -12,19 +31,11 @@ Support the translation of research to clinic within WEISS.
 
 ## Applications 
 
-It makes sense to think about what user applications SNAPPY might be used for, so we can try and answer "What does SNAPPY do?"
+[A list of applications that SNAPPY could be used for.](./applications) 
 
- - SmartLiverSurgery, liver
- - ardavin, kidney
- - Public engagement demo (BARD), AR
- - endo US, pancreas
- - Jonathan/Remi - US guidance, neuro
-
-##Alternative Platforms
+## Alternative Platforms
 
 [A list of other IGI or medical imaging platforms.](./alternatives) 
-
-## Minimum Requirements
 
 ### Integrations
 
