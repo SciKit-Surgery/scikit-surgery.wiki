@@ -20,9 +20,10 @@ It makes sense to think about what user applications SNAPPY might be used for, s
  - endo US, pancreas
  - Jonathan/Remi - US guidance, neuro
 
-[##Alternative Platforms](./Alternatives) 
+##Alternative Platforms
+[Here](./alternatives) 
 
-## Requirements
+## Minimum Requirements
 
 ### Integrations
 
