@@ -12,7 +12,7 @@ By providing a well engineered collection of software libraries and suitable inf
 - Support the translation of research software from bench to bedside in less than two years.
 - Support researchers in the dissemination of their research by allowing algorithms to be made widely available on standard platforms.
 
-SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SNAPPY used the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SNAPPY components can be written in any language, they must provide a python interface to allow use in an application.  
+SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SNAPPY uses the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SNAPPY components can be written in any language, they must provide a python interface to allow use in an application.  
 
 ## Minimum Requirements
 
