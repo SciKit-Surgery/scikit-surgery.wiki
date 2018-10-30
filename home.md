@@ -2,7 +2,7 @@
 
 SNAPPY is  collection of software developed by the Wellcome EPSRC Centre for Surgical Interventions and Sciences. The aim of SNAPPY software echos the aims of WEISS; to accelerate the translation of surgical research to clinical use. 
 
-## Aim __S__NAPPY is __N__ot a __P__latform with __PY__thon
+## Aim: SNAPPY is Not a Platform with PYthon
 
 SNAPPY is not a platform in the style of many of the existing [alternative](./Alternatives) medical imaging or IGI platforms. 
 Existing surgical and medical imaging [platforms](./Alternatives) usually provide an easy way to prototype new algorithms for surgery, for example [slicer](https://doi.org/10.1016/j.media.2016.06.011) or [NifTK](https://link.springer.com/article/10.1007/s11548-014-1124-7). However when it comes time to translate the algorithm to clinic the researcher is left with a very large dependency on third party software, most of which is not used by the specific application and sometimes is of dubious quality. A typical approach at this stage is to re-engineer the software before further clinical translation, which is costly and time consuming, leading to the ["valley of death"](https://doi.org/10.1016/j.media.2016.06.018) between research and application. SNAPPY aims to avoid the valley of death by providing a well engineered collection of modular, light weight libraries and application that can be used for both research and clinical application development.
