@@ -15,3 +15,4 @@ Stored as Issues, across multiple software repositories.
 
 # Questions
 
+* If we have requirements.rst for software requirements, then we document code with docstrings, then we have unit tests, which also define/validate the spec, then do we have too much duplication? What's a clean simple set of advice here?
