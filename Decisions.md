@@ -14,6 +14,3 @@ Stored as Issues, across multiple software repositories.
 | 18/10/2018 | Decided on naming and package conventions [See here](naming-convention)
 
 # Questions
-
-* If we have requirements.rst for software requirements, then we document code with docstrings, then we have unit tests, which also define/validate the spec, then do we have too much duplication? What's a clean simple set of advice here?
-* Is it worth taking the requirements (e.g. point based registration, pivot calibration, etc) and converting to a table, so we can mark which ones are done, in progress, what the status is, where to find it?
