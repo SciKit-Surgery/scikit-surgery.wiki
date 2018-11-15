@@ -13,5 +13,6 @@ Stored as Issues, across multiple software repositories.
 | 11/10/2018 | Update PythonTemplate, [Issue #4](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate/issues/4), [Issue #5](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate/issues/5) |
 | 18/10/2018 | Decided on naming and package conventions [See here](naming-convention) |
 | 8/11/2018 | Use ReadTheDocs format, and publish, Issue #19 in this project, implemented into [PythonTemplate as issue 21](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate/issues/21). |
-| 15/11/2018 | We now have 5 libraries that are broadly ready for wider release. <br/> PythonTemplate<br/>scikit-surgeryimage<br/>scikit-surgeryvideolag<br/>scikit-surgeryalgorithms<br/>scikit-surgerytransforms<br/>These should be published to Pypi and publisised internally (via slack). So add the pypi but to the ci script, and create a subgroup on weisslab to contain SNAPPY packages that are ready. | 
+| 15/11/2018 | We now have 5 libraries that are broadly ready for wider release. <br/> PythonTemplate<br/>scikit-surgeryimage<br/>scikit-surgeryvideolag<br/>scikit-surgeryalgorithms<br/>scikit-surgerytransforms<br/>These should be published to Pypi and publisised internally (via slack). So add the pypi bit to the ci script, and create a subgroup on weisslab to contain SNAPPY packages that are ready. | 
+| 15/11/2028 | Configuration control, agreed we will probably need a configuration manager in the future, but not to start on this yet. | 
 # Questions
