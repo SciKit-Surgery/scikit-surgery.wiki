@@ -1,3 +1,76 @@
+# Pushing as part of the CI pipeline
+
+**1.** Define PYPI_USER and PYPI_PASS variables for the repository/group, so that they can be accessed through the CI script.
+
+![image](uploads/ad42edb7e6778e80126323bee805eaa1/image.png)
+
+**2.** Add the following to the gitlab-ci.yml file.
+```
+# Add this at the top of the file
+variables:
+  PYPI_USER: SECURE
+  PYPI_PASS: SECURE
+```
+and 
+```
+deploy pip to production:
+
+  stage: deploy
+  when: manual
+  only:
+    - tags
+    
+  environment:
+    name: PyPI
+    url: https://pypi.python.org/pypi/scikit-surgeryimage
+    
+  tags:
+    - pip-production
+    
+  artifacts:
+    paths:
+    - dist/
+    
+  script:
+    # Install packages required to build/publish
+    # remove any previous distribution files
+    - pip install wheel twine setuptools
+    - rm -rf dist
+
+    # bundle installer
+    - python setup.py bdist_wheel
+
+    # Upload to testpypi server
+    - twine upload --repository pypi dist/* --username $PYPI_USER --password $PYPI_PASS
+
+```
+**3.** tag a release. At the command line:
+```
+git tag vX.Y.Z
+git push origin vX.Y.Z
+```
+or in Gitlab by going to Repository->Tags on the left hand menu.
+
+**4.** Go to the CI Pipeline and manually start the deploy step.
+
+![image](uploads/17775050bc79cd386631a7cf9c616475/image.png)
+
+
+## Notes
+
+The way to access the Gitlab variables (PYPI_USER and PYPI_PASS) differs depending on the runner OS (windows is %variable% and linux/mac is $variable) https://weisslab.cs.ucl.ac.uk/help/ci/variables/README#using-the-ci-variables-in-your-job-scripts.
+
+For pure Python projects, it doesn't matter which OS is on the runner that deploys, as it builds a universal wheel. If there are OS specific binaries to be included, there will need to be a separate deploy step for Windows/Mac/Linux.
+
+## Security
+
+The values of the Gitlab variables aren't visible to 'normal' users, only Admins and Repository Maintainers, but by default any user can call the variable in a script.
+For extra security, in sckit-surgeryimage they are set as 'Protected Variables', which means that they can only be accessed from Protected Branches (i.e. master) or Protected Tags. I also set it so that only Admins/Maintaners can create tagged releases, or merge to master, which should prevent the unlikely scenario of someone abusing the credentials.
+
+
+
+# Manually pushing a package to PyPI
+
 1. Create a ~./pypirc file specifying the distribution servers and login information e.g.:
 ```
 [distutils]
