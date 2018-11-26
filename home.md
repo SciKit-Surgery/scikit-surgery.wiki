@@ -9,10 +9,10 @@ Here's a quick lookup for things that are available:
 | Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
 | ------- | ----- | ----------- | ----------- | ------------- |
 | [scikit-surgery](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
-| [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore) | Core package, minimal dependency, just numpy and six? | [Yes](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore) | No | No |
+| [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependency, just numpy and six? | [Yes](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore) | No | No |
 | [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| No |
 [scikit-surgeryoverlay](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryoverlay) | Overlay models/text, based on vtk | [Yes](https://readthedocs.org/projects/scikit-surgeryoverlay/) | No | No |
-| [scikit-surgeryvideolag](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgeryvideolag) | App to measure video lag | [Yes](https://scikit-surgeryvideolag.readthedocs.io/en/latest/) | No | No |
+| [scikit-surgeryvideolag](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideolag) | App to measure video lag | [Yes](https://scikit-surgeryvideolag.readthedocs.io/en/latest/) | No | No |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerynditracker) | Library for NDI trackers | No | No | No |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
