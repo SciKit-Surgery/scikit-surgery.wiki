@@ -103,7 +103,7 @@ Its difficult to be fiddling with config params in the operating room. You might
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| YAML file format | After [this](https://weisslab.cs.ucl.ac.uk/WEISS/PlatformManagement/SNAPPY/issues/21) discussion, decided .json | scikit-surgerycore | [Issue](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore/issues/3) |
+| After [this](https://weisslab.cs.ucl.ac.uk/WEISS/PlatformManagement/SNAPPY/issues/21) discussion, decided .json |  Implemented | scikit-surgerycore | Please contribute further |
 
 
 ### Guidance Utilities
