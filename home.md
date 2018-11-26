@@ -110,9 +110,9 @@ Its difficult to be fiddling with config params in the operating room. You might
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
- * Coordinate System Conversion - imaging, tracking, physical, Cartesian, polar
- * Triangulated Surface Manipulation - smoothing, simplify, intersection with planes
- * Image Re-sampling - non-orthogonal slicing
+| Coordinate System Conversion - imaging, tracking, physical, Cartesian, polar | | | |
+| Triangulated Surface Manipulation - smoothing, simplify, intersection with planes | | | |
+| Image Re-sampling - non-orthogonal slicing | | | |
 
 [References](./References) 
 
