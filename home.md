@@ -58,49 +58,58 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 
 ### Data Capture
 
-| Feature | Notes |
-| ------- | ----- |
-| USB3 video | Base on opencv-python |
-| NDI Spectra, Veiga, Auora | |
-| Atracsys | Python wrapping C++ |
-| NDI Certus | Obsolete? |
-| BK 5000 | Network based? Pure python? |
-| Ultrasonix | Python wrapping C++ library, 32 bit only. |
-| Buffering | |
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
+| USB3 video | Base on opencv-python | scikit-surgeryimage | Please contribute |
+| NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Wait | 
+| Atracsys | Python wrapping C++ | Ask Matt, as Atracsys doing this | Wait |
+| NDI Certus | Obsolete? | | |
+| BK 5000 | Network based? Pure python? | | |
+| Ultrasonix | Python wrapping C++ library, 32 bit only. | | |
+| Buffering | | | |
 
 ### Algorithms
 
- * Point based registration
- * Pivot calibration
- * ICP
- * Global ICP
- * Rigid Body Transformation Manager
- * Video intrinsic calibration
- * Video stereo calibration
- * Video hand-eye calibration
- * Maria IPCAI2018
- * Surface recon (Stoyanov, Totz, OpenCV/MATLAB)
- * Ultrasound calibration (Point, Z-wire, Xiao)
- * Ultrasound reconstruction
- * FCN segmentation - or call out to some Deep Learning of some sort
- * Timing calibration
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
+| Point based registration | Implemented | scikit-surgerycore/algorithms | Please contribute |
+| Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Please contribute |
+| Pivot calibration | | | |
+| ICP | | | |
+| Global ICP | | | |
+| Video intrinsic calibration | | | |
+| Video stereo calibration | | | |
+| Video hand-eye calibration | | | |
+| Maria IPCAI2018 | | | |
+| Surface recon (Stoyanov, Totz, OpenCV/MATLAB) | | | |
+| Ultrasound calibration (Point, Z-wire, Xiao)| | | |
+| Ultrasound reconstruction | | | |
+| FCN segmentation | | | |
+| Timing calibration | | | |
  
 ### Visualisation Types
 
- * Surface/Wireframe - colour, opacity
- * Point cloud - RGB colour per point
- * Image plane in 3D space, e.g. ultrasound
- * Calibrated video view
- * Stereo visualisation
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
+| Surface/Wireframe - colour, opacity | | | |
+| Point cloud - RGB colour per point | | | |
+| Image plane in 3D space, e.g. ultrasound | | | |
+| Calibrated video view | | | |
+| Stereo visualisation | | | |
 
 ### Configuration
 
 Its difficult to be fiddling with config params in the operating room. You might not have a keyboard to hand, or you might be using a touchscreen. What about just starting an app via a pre-configured config file.
 
- * YAML file format
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
+| YAML file format | After [this](https://weisslab.cs.ucl.ac.uk/WEISS/PlatformManagement/SNAPPY/issues/21) discussion, decided .json | scikit-surgerycore | [Issue](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore/issues/3) |
+
 
 ### Guidance Utilities
 
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
  * Coordinate System Conversion - imaging, tracking, physical, Cartesian, polar
  * Triangulated Surface Manipulation - smoothing, simplify, intersection with planes
  * Image Re-sampling - non-orthogonal slicing
