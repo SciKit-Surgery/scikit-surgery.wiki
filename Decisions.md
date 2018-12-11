@@ -17,5 +17,7 @@ Stored as Issues, across multiple software repositories.
 | 15/11/2018 | Configuration control, agreed we will probably need a configuration manager in the future, but not to start on this yet. Update: Implemented for SmartLiver, issue 3 in scikit-surgerycore., reads .json. | 
 | 29/11/2018 | Use VTK for all overlays (text/shapes etc) rather than OpenCV |
 | 3/12/2018 | Still use semantic versioning, even during early days, likely to end up with large minor version number before first milestone release |
+| 11/12/2018 | Decided we MUST use "Issue #<issue number>" in commit message |
+| 11/12/2018 | Decided, multiple small apps in a project is better than multiple projects each containing one app.|
 
 # Questions
