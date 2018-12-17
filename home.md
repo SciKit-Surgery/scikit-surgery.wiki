@@ -12,7 +12,7 @@ Here's a quick lookup for things that are available:
 | [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependency, just numpy and six? | [Yes](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerycore) | [Yes](https://pypi.org/project/scikit-surgerycore/) | No |
 | [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| No |
 [scikit-surgeryoverlay](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryoverlay) | Overlay models/text, based on vtk | [Yes](https://readthedocs.org/projects/scikit-surgeryoverlay/) | No | No |
-| [scikit-surgeryvideolag](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideolag) | App to measure video lag | [Yes](https://scikit-surgeryvideolag.readthedocs.io/en/latest/) | No | No |
+| [scikit-surgeryvideoutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideoutils) | Various video apps, e.g. measure lag | [Yes]https://scikit-surgeryvideoutils.readthedocs.io/en/latest/) | No | No |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerynditracker) | Library for NDI trackers | No | No | No |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
