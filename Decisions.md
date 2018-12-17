@@ -18,6 +18,6 @@ Stored as Issues, across multiple software repositories.
 | 29/11/2018 | Use VTK for all overlays (text/shapes etc) rather than OpenCV |
 | 3/12/2018 | Still use semantic versioning, even during early days, likely to end up with large minor version number before first milestone release |
 | 11/12/2018 | Decided we MUST use "Issue #<issue number>" in commit message |
-| 11/12/2018 | Decided, multiple small apps in a project is better than multiple projects each containing one app.|
+| 11/12/2018 | Decided, multiple small apps in a project is better than multiple projects each containing one app. <br/>scikit-surgeryvideolag now obsolete, use scikit-surgeryvideoutils instead. |
 
 # Questions
