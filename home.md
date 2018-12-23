@@ -11,8 +11,8 @@ Here's a quick lookup for things that are available:
 | [scikit-surgery](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
 | [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependency, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
 | [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
-[scikit-surgeryoverlay](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryoverlay) | Overlay models/text, based on vtk | [Yes](https://readthedocs.org/projects/scikit-surgeryoverlay/) | No | No |
-| [scikit-surgeryvideoutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideoutils) | Various video apps, e.g. measure lag | [Yes](https://scikit-surgeryvideoutils.readthedocs.io/en/latest/) | No | No |
+[scikit-surgeryoverlay](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryoverlay) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryoverlay.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryoverlay/) | N/A |
+| [scikit-surgeryvideoutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideoutils) | Various video apps, e.g. measure lag | [Yes](https://scikit-surgeryvideoutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvideoutils/) | N/A |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/scikit-surgerynditracker) | Library for NDI trackers | No | No | No |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
