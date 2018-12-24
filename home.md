@@ -63,7 +63,7 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | ------- | ----- | ------ | ------ |
 | USB3 video | Base on opencv-python | scikit-surgeryimage | Please contribute further |
 | NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Wait | 
-| Atracsys |  Ask Matt, as Atracsys doing this | | Wait |
+| Atracsys |  Atracsys doing one, due 21st Jan 2019 | | Wait |
 | NDI Certus | Obsolete? | | |
 | BK 5000 | Network based? Pure python? | | |
 | Ultrasonix | Python wrapping C++ library, 32 bit only. | | |
