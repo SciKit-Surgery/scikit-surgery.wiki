@@ -98,6 +98,14 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | Calibrated video view | | | |
 | Stereo visualisation | | | |
 
+### User Interfaces
+
+| Feature | Notes | Where? | Status | 
+| ------- | ----- | ------ | ------ |
+| Voice recognition | | | |
+| Gesture recognition | | | |
+| Foot pedals | | | |
+
 ### Configuration
 
 Its difficult to be fiddling with config params in the operating room. You might not have a keyboard to hand, or you might be using a touchscreen. What about just starting an app via a pre-configured config file.
