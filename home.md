@@ -61,7 +61,7 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| USB3 video | Base on opencv-python | scikit-surgeryimage | Please contribute further |
+| USB3 video | Base on opencv-python | scikit-surgeryimage | Ready for contributions |
 | NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Wait | 
 | Atracsys |  Atracsys doing one, due 21st Jan 2019 | | Wait |
 | NDI Certus | Obsolete? | | |
@@ -73,8 +73,8 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| Point based registration | Implemented | scikit-surgerycore/algorithms | Please contribute further |
-| Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Please contribute further |
+| Point based registration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
+| Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Ready for contributions |
 | Pivot calibration | | | |
 | ICP | | | |
 | Global ICP | | | |
