@@ -13,7 +13,7 @@ Here's a quick lookup for things that are available:
 | [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
 [scikit-surgeryoverlay](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryoverlay) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryoverlay.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryoverlay/) | N/A |
 | [scikit-surgeryvideoutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideoutils) | Various video apps, e.g. measure lag | [Yes](https://scikit-surgeryvideoutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvideoutils/) | N/A |
-| [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | Yes | Yes | N/A |
+| [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | N/A |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
 
