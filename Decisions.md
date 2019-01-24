@@ -19,5 +19,7 @@ Stored as Issues, across multiple software repositories.
 | 3/12/2018 | Still use semantic versioning, even during early days, likely to end up with large minor version number before first milestone release |
 | 11/12/2018 | Decided we MUST use "Issue #<issue number>" in commit message |
 | 11/12/2018 | Decided, multiple small apps in a project is better than multiple projects each containing one app. <br/>scikit-surgeryvideolag now obsolete, use scikit-surgeryvideoutils instead. |
+| 17/1/2019 | Decided. Tom refactoring Ardavin to use SNAPPY. Mian, move towards re-working BARD. Steve working on first tutorial to spread the news on PythonTemplate and SNAPPY |
+| 24/1/2019 | [CMakeCatchTemplate](https://github.com/MattClarkson/CMakeCatchTemplate) now on [PyPI](https://pypi.org/project/CMakeCatchTemplatePython/), for Windows, Linux and Mac wheels in C++ | 
 
 # Questions
