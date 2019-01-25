@@ -14,6 +14,8 @@ Here's a quick lookup for things that are available:
 [scikit-surgeryvtk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
 | [scikit-surgeryvideoutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvideoutils) | Various video apps, e.g. measure lag | [Yes](https://scikit-surgeryvideoutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvideoutils/) | N/A |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | N/A |
+| [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
+| [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
 
@@ -62,11 +64,11 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
 | USB3 video | Base on opencv-python | scikit-surgeryimage | Ready for contributions |
-| NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Wait | 
+| NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Ready for contributions | 
 | Atracsys |  Atracsys doing one, due 21st Jan 2019 | | Wait |
 | NDI Certus | Obsolete? | | |
 | BK 5000 | Network based? Pure python? | | |
-| Ultrasonix | Python wrapping C++ library, 32 bit only. | | |
+| Ultrasonix | Python wrapping C++ library, 32 bit windows only. | | |
 | Buffering | | | |
 
 ### Algorithms
@@ -75,7 +77,7 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | ------- | ----- | ------ | ------ |
 | Point based registration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
 | Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Ready for contributions |
-| Pivot calibration | | | |
+| Pivot calibration | Mian, part of BARD re-write | scikit-surgerycore/algorithms | |
 | ICP | | | |
 | Global ICP | | | |
 | Video intrinsic calibration | | | |
@@ -112,7 +114,7 @@ Its difficult to be fiddling with config params in the operating room. You might
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| After [this](https://weisslab.cs.ucl.ac.uk/WEISS/PlatformManagement/SNAPPY/issues/21) discussion, decided .json |  Implemented | scikit-surgerycore | Please contribute further |
+| After [this](https://weisslab.cs.ucl.ac.uk/WEISS/PlatformManagement/SNAPPY/issues/21) discussion, decided .json |  Implemented | scikit-surgerycore | Ready for contributions|
 
 
 ### Guidance Utilities
