@@ -17,6 +17,13 @@ Here's a quick lookup for things that are available:
 | [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
 | [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
 
+And here are links to tutorials and teaching materials.
+
+| Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
+| ------- | ----- | ----------- | ----------- | ------------- |
+| [SNAPPY Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | N/A |
+| [SNAPPY Workshop 01]()https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01 | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | N/A |
+
 ## Aim: SNAPPY is Not a Platform with PYthon
 
 SNAPPY is not a platform in the style of many of the existing [alternative](./Alternatives) medical imaging or IGI platforms. 
