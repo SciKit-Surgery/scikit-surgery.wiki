@@ -132,6 +132,11 @@ Its difficult to be fiddling with config params in the operating room. You might
 | Triangulated Surface Manipulation - smoothing, simplify, intersection with planes | | | |
 | Image Re-sampling - non-orthogonal slicing | | | |
 
+### Download Statistics
+
+[scikit-surgeryvtk 2019-02-06 Downloads by Python version] (https://weisslab.cs.ucl.ac.uk/StephenThompson/snappydownloadstatistics/blob/master/results_csv/results-20190206-121206.csv)
+
 [References](./References) 
+
 
 
