@@ -132,6 +132,11 @@ Its difficult to be fiddling with config params in the operating room. You might
 | Triangulated Surface Manipulation - smoothing, simplify, intersection with planes | | | |
 | Image Re-sampling - non-orthogonal slicing | | | |
 
+### Internal PyPI server
+
+A local test PyPI server is up and running to host internally developed pip packages. For privacy and security, the server is accessible only from inside the UCL and not available from external network. To view the package list visit [http://128.16.6.189:8080](http://128.16.6.189:8080). The username is `compass` and password is `Compass@007`. Once logged-in you can list the packages and install it using command e.g. for flask `pip install -i http://localhost:8080/simple/ flask`. Give the mentioned username and password when requested.
+
+
 ### Download Statistics
 
 [scikit-surgeryvtk 2019-02-06 Downloads by Python version](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappydownloadstatistics/blob/master/results_csv/results-20190206-121206.csv)
