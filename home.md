@@ -15,6 +15,7 @@ Here's a quick lookup for things that are available:
 [scikit-surgeryvtk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
 | [scikit-surgeryutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | N/A |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | N/A |
+| [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | No | No |
 | [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
 | [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
 
