@@ -76,7 +76,7 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Ready for contributions | 
 | Atracsys |  Atracsys doing one, due 21st Jan 2019 | | Wait |
 | NDI Certus | Obsolete? | | |
-| BK 5000 | Network based? Pure python? | | |
+| BK 5000 | Network based? Pure python? | scikit-surgerybk | Wait |
 | Ultrasonix | Python wrapping C++ library, 32 bit windows only. | | |
 | Buffering | | | |
 
@@ -103,11 +103,11 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| Surface/Wireframe - colour, opacity | | | |
-| Point cloud - RGB colour per point | | | |
-| Image plane in 3D space, e.g. ultrasound | | | |
-| Calibrated video view | | | |
-| Stereo visualisation | | | |
+| Surface/Wireframe - colour, opacity | | scikit-surgeryvtk | Ready for contributions |
+| Point cloud - RGB colour per point | | scikit-surgeryvtk | Ready for contributions |
+| Image plane in 3D space, e.g. ultrasound | | scikit-surgeryvtk | Ready for contributions |
+| Calibrated video view | | scikit-surgeryvtk | Ready for contributions |
+| Stereo visualisation | interlaced for 3D monitor | scikit-surgeryvtk| kinda-done |
 
 ### User Interfaces
 
