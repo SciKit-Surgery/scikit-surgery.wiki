@@ -9,13 +9,15 @@ Here's a quick lookup for things that are available:
 | Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
 | ------- | ----- | ----------- | ----------- | ------------- |
 | [scikit-surgery](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
-| [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependency, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
+| [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependencies, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
 | [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
-| [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
 [scikit-surgeryvtk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
 | [scikit-surgeryutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | N/A |
 | [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | N/A |
 | [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | No | No |
+| [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
+| [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++ | No | No | No |
+| [scikit-surgerygpucpp](https://github.com/UCL/scikit-surgerygpucpp) | GPU functions, in C++ | No | No | No |
 | [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
 | [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
 
