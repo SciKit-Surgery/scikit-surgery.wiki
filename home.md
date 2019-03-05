@@ -17,7 +17,7 @@ Here's a quick lookup for things that are available:
 | [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | No | No |
 | [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
 | [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgerypclcpp/) | No |
-| [scikit-surgerygpucpp](https://github.com/UCL/scikit-surgerygpucpp) | GPU functions, in C++ | No | No | No |
+| [scikit-surgerygpucpp](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerygpucpp) | GPU functions, in C++ | No | No | No |
 | [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
 | [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
 
