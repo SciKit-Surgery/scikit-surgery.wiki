@@ -88,7 +88,7 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | ------- | ----- | ------ | ------ |
 | Point based registration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
 | Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Ready for contributions |
-| Pivot calibration | Mian, part of BARD re-write | scikit-surgerycore/algorithms | |
+| Pivot calibration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
 | ICP | | | |
 | Global ICP | | | |
 | Video intrinsic calibration | | | |
