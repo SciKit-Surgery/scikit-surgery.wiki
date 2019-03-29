@@ -22,5 +22,6 @@ Stored as Issues, across multiple software repositories.
 | 17/1/2019 | Decided. Tom refactoring Ardavin to use SNAPPY. Mian, move towards re-working BARD. Steve working on first tutorial to spread the news on PythonTemplate and SNAPPY |
 | 24/1/2019 | [CMakeCatchTemplate](https://github.com/MattClarkson/CMakeCatchTemplate) now on [PyPI](https://pypi.org/project/CMakeCatchTemplatePython/), for Windows, Linux and Mac wheels in C++ | 
 | 7/2/2019 | Decided that rather than install runners on Mock OR machines, we would have user accounts dedicated to each research group, who can then install/deploy as necessary. When a better use case becomes clear we can think again. |
+| 29/03/2019 | Having multiple classes in a single file/module is acceptable for Python projects. Any C++ code should stick to 1 class per file. |
 
 # Questions
