@@ -16,7 +16,7 @@ Here's a quick lookup for things that are available:
 | [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | No | No |
 | [scikit-surgeryutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | N/A |
 | [scikit-surgerybard](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybard) | Basic Augmented Reality Demo (BARD) | No | No | No |
-| [scikit-surgery-davinci](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-davinci) | DaVinci overlay app | No | No | No |
+| [scikit-surgerydavinci](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerydavinci) | DaVinci overlay app | No | No | No |
 | [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
 | [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++ | No | [Yes](https://pypi.org/project/scikit-surgerypclcpp/) | No |
 | [scikit-surgerygpucpp](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerygpucpp) | GPU functions, in C++ | No | No | No |
