@@ -28,6 +28,7 @@ And here are links to tutorials and teaching materials.
 | Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
 | ------- | ----- | ----------- | ----------- | ------------- |
 | [SNAPPY Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | N/A |
+| [SNAPPY Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPi  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A | N/A |
 | [SNAPPY Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | N/A |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
