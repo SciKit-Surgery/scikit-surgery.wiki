@@ -83,10 +83,10 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | ------- | ----- | ------ | ------ |
 | USB3 video | Base on opencv-python | scikit-surgeryimage | Ready for contributions |
 | NDI Spectra, Veiga, Auora | Ask Steve | scikit-surgerynditracker | Ready for contributions | 
-| Atracsys |  Atracsys doing one, due 21st Jan 2019 | | Wait |
+| Atracsys |  Atracsys released Python API | | Need developer |
 | NDI Certus | Obsolete? | | |
-| BK 5000 | Network based? Pure python? | scikit-surgerybk | Wait |
-| Ultrasonix | Python wrapping C++ library, 32 bit windows only. | | |
+| BK 5000 | Network based? Pure python? | scikit-surgerybk | Ready for contributions |
+| Ultrasonix | Python wrapping C++ library, 32 bit windows only. | | Can be done, but do we need it. |
 | Buffering | | | |
 
 ### Algorithms
@@ -96,13 +96,13 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | Point based registration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
 | Rigid Body Transformation Manager | Implemented | scikit-surgerycore/transforms | Ready for contributions |
 | Pivot calibration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
-| ICP | | | |
+| ICP | Implemented | scikit-surgerypcl | Ready for contributions |
 | Global ICP | | | |
-| Video intrinsic calibration | | | |
-| Video stereo calibration | | | |
-| Video hand-eye calibration | | | |
+| Video intrinsic calibration | | Just use OpenCV | |
+| Video stereo calibration | | Just use OpenCV | |
+| Video hand-eye calibration | One in SmartLiver, but protocol is fairly application dependent? | | Discuss? |
 | Maria IPCAI2018 | | | |
-| Surface recon (Stoyanov, Totz, OpenCV/MATLAB) | | | |
+| Surface recon (Stoyanov, Totz, OpenCV/MATLAB) | Stoyanov 2010 MICCAI in scikit-surgeryopencvcpp | | Ready for contributions |
 | Ultrasound calibration (Point, Z-wire, Xiao)| | | |
 | Ultrasound reconstruction | | | |
 | FCN segmentation | | | |
@@ -116,15 +116,15 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | Point cloud - RGB colour per point | | scikit-surgeryvtk | Ready for contributions |
 | Image plane in 3D space, e.g. ultrasound | | scikit-surgeryvtk | Ready for contributions |
 | Calibrated video view | | scikit-surgeryvtk | Ready for contributions |
-| Stereo visualisation | interlaced for 3D monitor | scikit-surgeryvtk| kinda-done |
+| Stereo visualisation | interlaced for 3D monitor | scikit-surgeryvtk| kinda-done, but better to use hardware adaptors |
 
 ### User Interfaces
 
 | Feature | Notes | Where? | Status | 
 | ------- | ----- | ------ | ------ |
-| Voice recognition | | | |
+| Voice recognition | | scikit-surgeryspeech | Ready for contributions |
 | Gesture recognition | | | |
-| Foot pedals | | | |
+| Foot pedals | | on order | |
 
 ### Configuration
 
