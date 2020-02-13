@@ -146,6 +146,10 @@ Its difficult to be fiddling with config params in the operating room. You might
 | Triangulated Surface Manipulation - smoothing, simplify, intersection with planes | | | |
 | Image Re-sampling - non-orthogonal slicing | | | |
 
+### Publication Strategy
+
+Publicising SNAPPY is an important part of our mission. We aim to present at conferences relevant to image guided interventions and to research software engineering. We have successfully published in the [Journal of Open Research Software](https://openresearchsoftware.metajnl.com/) and [IJCARS](https://www.springer.com/journal/11548). Another possible place to publish is the [Python Collection](https://f1000research.com/collections/python) from F1000 research.
+
 ### Internal PyPI server
 
 A local test PyPI server is up and running to host internally developed pip packages. For privacy and security, the server is accessible only from inside the UCL and not available from external network. To view the package list visit [http://128.16.6.189:8080](http://128.16.6.189:8080). The username is `compass` and password is `Compass@007`. Once logged-in you can list the packages and install it using command e.g. for flask `pip install -i http://localhost:8080/simple/ flask`. Give the mentioned username and password when requested.
