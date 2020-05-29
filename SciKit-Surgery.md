@@ -1,6 +1,6 @@
-# Surgical NAvigation Platform with PYthon (SNAPPY)
+# SciKit_Surgery
 
-SNAPPY is  collection of software developed by the Wellcome EPSRC Centre for Surgical Interventions and Sciences. The aim of SNAPPY software echos the aims of WEISS; to accelerate the translation of surgical research to clinical use. 
+SciKit-Surgery is a collection of software developed by the Wellcome EPSRC Centre for Surgical Interventions and Sciences. The aim of SciKit-Surgery software echos the aims of WEISS; to accelerate the translation of surgical research to clinical use. 
 
 ## Delivered Packages
 
@@ -8,17 +8,18 @@ Here's a quick lookup for things that are available:
 
 | Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
 | ------- | ----- | ----------- | ----------- | ------------- |
-| [scikit-surgery](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
-| [scikit-surgerycore](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerycore) | Core package, minimal dependencies, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
-| [scikit-surgeryimage](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
-[scikit-surgeryvtk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
-| [scikit-surgerynditracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | No |
-| [scikit-surgeryarucotracker](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryarucotracker) | Library for ArUco trackers | [Yes](https://readthedocs.org/projects/scikit-surgeryarucotracker/) | [Yes](https://pypi.org/project/scikit-surgeryarucotracker/) | No |
+| [scikit-surgery](https://github.com/UCL/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
+| [scikit-surgerycore](https://github.com/UCL/scikit-surgerycore) | Core package, minimal dependencies, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
+| [scikit-surgeryimage](https://github.com/UCL/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
+[scikit-surgeryvtk](https://github.com/UCL/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
+[scikit-surgerycalibration](https://github.com/UCL/scikit-surgerycalibration) | Camera and pointer calibration | [Yes](https://scikit-surgerycalibration.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycalibration/) | N/A |
+| [scikit-surgerynditracker](https://github.com/UCL/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | No |
+| [scikit-surgeryarucotracker](github.com/UCL/scikit-surgeryarucotracker) | Library for ArUco trackers | [Yes](https://readthedocs.org/projects/scikit-surgeryarucotracker/) | [Yes](https://pypi.org/project/scikit-surgeryarucotracker/) | No |
 | [scikit-surgerytrackervisualisation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerytrackervisualisation) | Live visualisation for surgerytrackers | [Yes](https://scikit-surgerytrackervisualisation.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerytrackervisualisation/) | No |
 | [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | [yes](https://pypi.org/project/scikit-surgerybk/) | No |
 | [scikit-surgeryutils](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | N/A |
-| [scikit-surgerybard](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybard) | Basic Augmented Reality Demo (BARD) | No | No | No |
-| [SnappySonic](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerytorsosimulator/) | Ultrasound acquisition replay simulator | [yes](https://scikit-surgery-torso-simulator.readthedocs.io/en/latest/?badge=latest) | [yes](https://pypi.org/project/scikit-surgerytorsosimulator/) | No |
+| [scikit-surgerybard](https://github.com/UCL/scikit-surgerybard) | Basic Augmented Reality Demo (BARD) | No | No | No |
+| [SnappySonic](https://github.com/UCL/snappysonic/) | Ultrasound acquisition replay simulator | [yes](https://snappysonic.readthedocs.io/en/latest/?badge=latest) | [yes](https://pypi.org/project/snappysonic/) | No |
 | [scikit-surgerydavinci](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerydavinci) | DaVinci overlay app | [Yes](https://readthedocs.org/projects/scikit-surgery-davinci/) | [Yes](https://pypi.org/project/scikit-surgerydavinci/) | No |
 | [scikit-surgery-evaluation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-evaluation) | Application for surgical skills evaluation | [Yes](https://scikit-surgery-evaluation.readthedocs.io/en/latest) | [Yes](https://pypi.org/project/scikit-surgery-evaluation/) | No |
 | [scikit-surgery-sphere-fitting](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-sphere-fitting) | Fits sphere to VTK data, example module from tutorial 2 | [Yes](https://readthedocs.org/projects/scikit-surgery-sphere-fitting/) | [Yes](https://pypi.org/project/scikit-surgery-sphere-fitting/) | No |
@@ -34,13 +35,14 @@ And here are links to tutorials and teaching materials.
 
 | Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
 | ------- | ----- | ----------- | ----------- | ------------- |
-| [SNAPPY Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | N/A |
-| [SNAPPY Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPi  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A | N/A |
-| [SNAPPY Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | N/A |
+| [SciKit-Surgery Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | N/A |
+| [SciKit-Surgery Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPi  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A | N/A |
+| [SciKit-Surgery Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | N/A |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
 
-SNAPPY is not a platform in the style of many of the existing [alternative](./Alternatives) medical imaging or IGI platforms. 
+SciKit-Surgery forms part the WEISS SNAPPY platform grant (Surgical NAvigation Platform in PYthon).
+SciKit-Surgery is not a platform in the style of many of the existing [alternative](./Alternatives) medical imaging or IGI platforms. 
 Existing surgical and medical imaging [platforms](./Alternatives) usually provide an easy way to prototype new algorithms for surgery, for example [slicer](https://doi.org/10.1016/j.media.2016.06.011) or [NifTK](https://link.springer.com/article/10.1007/s11548-014-1124-7). However when it comes time to translate the algorithm to clinic the researcher is left with a very large dependency on third party software, most of which is not used by the specific application and sometimes is of dubious quality. A typical approach at this stage is to re-engineer the software before further clinical translation, which is costly and time consuming, leading to the ["valley of death"](https://doi.org/10.1016/j.media.2016.06.018) between research and application. SNAPPY aims to avoid the valley of death by providing a well engineered collection of modular, light weight libraries and application that can be used for both research and clinical application development.
 
 By providing a well engineered collection of software libraries and suitable infrastructure, the SNAPPY platforms aims to;
@@ -48,11 +50,11 @@ By providing a well engineered collection of software libraries and suitable inf
 - Support the translation of research software from bench to bedside in less than two years.
 - Support researchers in the dissemination of their research by allowing algorithms to be made widely available on standard platforms.
 
-SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SNAPPY uses the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SNAPPY components can be written in any language, they must provide a python interface to allow use in an application.  
+SciKit-Surgery is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SciKit-Surgery uses the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SciKIt-Surgery components can be written in any language, they must provide a python interface to allow use in an application.  
 
 ## Minimum Requirements
 
-["Software process: the key to developing robust, reusable and maintainable open-source software"](https://doi.org/10.1109/ISBI.2004.1398621), explains how good software process supports the development of robust, reusable and useful software for medical applications. In line with good software process all SNAPPY software should meed the following minimum requirements.
+["Software process: the key to developing robust, reusable and maintainable open-source software"](https://doi.org/10.1109/ISBI.2004.1398621), explains how good software process supports the development of robust, reusable and useful software for medical applications. In line with good software process all SciKIt-Surgery software should meed the following minimum requirements.
 
 - Must provide documentation to explain what the software is expected to do and the software's intended inputs and outputs.
 - Should provide unit tests to check that the software is performing as intended. 
@@ -67,7 +69,7 @@ SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wi
 
 ## Applications 
 
-[A list of applications that SNAPPY could be used for.](./applications) 
+[A list of applications that SciKit-Surgery could be used for.](./applications) 
 
 ## Alternative Platforms
 
@@ -75,7 +77,7 @@ SNAPPY is inspired by the [unix software philosophy](https://en.wikipedia.org/wi
 
 ### Integrations
 
- * Use PLUS if PLUS supports any device out of the box, stream to SNAPPY via OpenIGTLink
+ * Use PLUS if PLUS supports any device out of the box, stream to SciKit-Surgery via OpenIGTLink
  * Use ROS if ROS supports devices out of the box, ROS has an OpenIGTLink bridge, or we parse ROS messages
 
 So, if we use ROS or PLUS as data-sources, then we can easily receive images/tracking via the network. This is good for code modularity, but is more fiddly to launch. There will be cases where we want a single application to just run, or need everything in the same memory space, or for performance reasons we code our own python module. So, the packages below will still be needed in some way.
@@ -148,7 +150,7 @@ Its difficult to be fiddling with config params in the operating room. You might
 
 ### Publication Strategy
 
-Publicising SNAPPY is an important part of our mission. We aim to present at conferences relevant to image guided interventions and to research software engineering. We have successfully published in the [Journal of Open Research Software](https://openresearchsoftware.metajnl.com/) and [IJCARS](https://www.springer.com/journal/11548). Another possible place to publish is the [Python Collection](https://f1000research.com/collections/python) from F1000 research.
+Publicising SciKit-Surgery is an important part of our mission. We aim to present at conferences relevant to image guided interventions and to research software engineering. We have successfully published in the [Journal of Open Research Software](https://openresearchsoftware.metajnl.com/) and [IJCARS](https://www.springer.com/journal/11548). Another possible place to publish is the [Python Collection](https://f1000research.com/collections/python) from F1000 research.
 
 ### Internal PyPI server
 
