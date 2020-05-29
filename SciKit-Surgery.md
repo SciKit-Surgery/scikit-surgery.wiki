@@ -52,6 +52,17 @@ By providing a well engineered collection of software libraries and suitable inf
 
 SciKit-Surgery is inspired by the [unix software philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of providing small libraries and applications that do one task well. The resulting applications can be rapidly connected together by taking advantage of a well defined and standardised interfaces. SciKit-Surgery uses the python programming language to connect its various libraries and applications. Use of the python language enables the easy handling of the various data types encountered in surgical research, and the language widely used and understood by the research community. So whilst individual SciKIt-Surgery components can be written in any language, they must provide a python interface to allow use in an application.  
 
+## Publications
+
+Please cite this one if you use the SciKit-Surgery libraries
+[SciKit-Surgery: compact libraries for surgical navigation.
+S Thompson, T Dowrick, M Ahmad, G Xiao, B Koo, E Bonmati, K Kahl, ...
+International Journal of Computer Assisted Radiology and Surgery](http://link.springer.com/article/10.1007/s11548-020-02180-5)
+
+[SnappySonic: An Ultrasound Acquisition Replay Simulator
+S Thompson, T Dowrick, G Xiao, J Ramalhinho, M Robu, M Ahmad, ...
+Journal of Open Research Software 8 (1)](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.289/)
+
 ## Minimum Requirements
 
 ["Software process: the key to developing robust, reusable and maintainable open-source software"](https://doi.org/10.1109/ISBI.2004.1398621), explains how good software process supports the development of robust, reusable and useful software for medical applications. In line with good software process all SciKIt-Surgery software should meed the following minimum requirements.
