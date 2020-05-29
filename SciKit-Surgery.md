@@ -55,6 +55,7 @@ SciKit-Surgery is inspired by the [unix software philosophy](https://en.wikipedi
 ## Publications
 
 Please cite this one if you use the SciKit-Surgery libraries
+
 [SciKit-Surgery: compact libraries for surgical navigation.
 S Thompson, T Dowrick, M Ahmad, G Xiao, B Koo, E Bonmati, K Kahl, ...
 International Journal of Computer Assisted Radiology and Surgery](http://link.springer.com/article/10.1007/s11548-020-02180-5)
@@ -62,6 +63,10 @@ International Journal of Computer Assisted Radiology and Surgery](http://link.sp
 [SnappySonic: An Ultrasound Acquisition Replay Simulator
 S Thompson, T Dowrick, G Xiao, J Ramalhinho, M Robu, M Ahmad, ...
 Journal of Open Research Software 8 (1)](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.289/)
+
+[See SnappySonic in action](https://www.youtube.com/watch?v=BI4qyg9NEOk)
+
+[See BARD in action](https://www.youtube.com/watch?v=jWVsO4nkcZI)
 
 ## Minimum Requirements
 
