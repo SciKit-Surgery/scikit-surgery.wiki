@@ -120,11 +120,11 @@ So, if we use ROS or PLUS as data-sources, then we can easily receive images/tra
 | Pivot calibration | Implemented | scikit-surgerycore/algorithms | Ready for contributions |
 | ICP | Implemented | scikit-surgerypcl | Ready for contributions |
 | Global ICP | | | |
-| Video intrinsic calibration | | Just use OpenCV | |
-| Video stereo calibration | | Just use OpenCV | |
-| Video hand-eye calibration | One in SmartLiver, but protocol is fairly application dependent? | | Discuss? |
+| Video intrinsic calibration | Implemented | scikit-surgerycalibration/video | Ready for contributions |
+| Video stereo calibration | Implemented | scikit-surgerycalibration/video | Ready for contributions |
+| Video hand-eye calibration | Implemented | scikit-surgerycalibration/video | Ready for contributions |
 | Maria IPCAI2018 | | | |
-| Surface recon (Stoyanov, Totz, OpenCV/MATLAB) | Stoyanov 2010 MICCAI in scikit-surgeryopencvcpp | | Ready for contributions |
+| Surface recon | Implemented | Stoyanov 2010 MICCAI in scikit-surgeryopencvcpp, see also scikit-surgerysurfacematch for an extensible framework, to plug-play your own segmentation/reconstruction/registration loop. | Ready for contributions |
 | Ultrasound calibration (Point, Z-wire, Xiao)| | | |
 | Ultrasound reconstruction | | | |
 | FCN segmentation | | | |
