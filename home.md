@@ -26,7 +26,7 @@ Here's a quick lookup for things that are available:
 | [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
 | [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgerypclcpp/) | No |
 | [scikit-surgerygpucpp](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerygpucpp) | GPU functions, in C++, wrapped in Python. | No | No | No |
-| [scikit-surgeryspeech](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgeryspeech) | Speech services for image-guided surgery | No (due to porcupine) | [Yes](https://pypi.org/project/scikit-surgeryspeech/) | No |
+| [scikit-surgeryspeech](https://github.com/UCL/scikit-surgeryspeech) | Speech services for image-guided surgery | No (due to porcupine) | [Yes](https://pypi.org/project/scikit-surgeryspeech/) | No |
 | [scikit-surgerytf](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerytf) | Tensor flow examples and utilities for image-guided surgery | No | No | No |
 | [scikit-surgerysurfacematch](https://github.com/UCL/scikit-surgerysurfacematch) | Library for registering 3D point clouds to 2D video | Yes | Yes | N/A |
 | [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
