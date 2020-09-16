@@ -6,39 +6,39 @@ SciKit-Surgery is a collection of software developed by the Wellcome EPSRC Centr
 
 Here's a quick lookup for things that are available:
 
-| Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
-| ------- | ----- | ----------- | ----------- | ------------- |
-| [scikit-surgery](https://github.com/UCL/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) | N/A |
-| [scikit-surgerycore](https://github.com/UCL/scikit-surgerycore) | Core package, minimal dependencies, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | N/A |
-| [scikit-surgeryimage](https://github.com/UCL/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| N/A |
-[scikit-surgeryvtk](https://github.com/UCL/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) | N/A |
-[scikit-surgerycalibration](https://github.com/UCL/scikit-surgerycalibration) | Camera and pointer calibration | [Yes](https://scikit-surgerycalibration.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycalibration/) | N/A |
-| [scikit-surgerynditracker](https://github.com/UCL/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | [Yes](https://pypi.org/project/scikit-surgerynditracker/) | No |
-| [scikit-surgeryarucotracker](github.com/UCL/scikit-surgeryarucotracker) | Library for ArUco trackers | [Yes](https://readthedocs.org/projects/scikit-surgeryarucotracker/) | [Yes](https://pypi.org/project/scikit-surgeryarucotracker/) | No |
-| [scikit-surgerytrackervisualisation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerytrackervisualisation) | Live visualisation for surgerytrackers | [Yes](https://scikit-surgerytrackervisualisation.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerytrackervisualisation/) | No |
-| [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | [yes](https://pypi.org/project/scikit-surgerybk/) | No |
-| [scikit-surgeryutils](https://github.com/UCL/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | N/A |
+| Project | Notes | ReadTheDocs | Public PyPI | 
+| ------- | ----- | ----------- | ----------- | 
+| [scikit-surgery](https://github.com/UCL/scikit-surgery) | Placeholder to install other packages | [Yes](https://scikit-surgery.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgery/) |
+| [scikit-surgerycore](https://github.com/UCL/scikit-surgerycore) | Core package, minimal dependencies, just numpy and six? | [Yes](https://scikit-surgerycore.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycore/) | 
+| [scikit-surgeryimage](https://github.com/UCL/scikit-surgeryimage) | Image processing, based on opencv-python | [Yes](https://scikit-surgeryimage.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryimage/)| 
+[scikit-surgeryvtk](https://github.com/UCL/scikit-surgeryvtk) | Overlay models/text, based on vtk | [Yes](https://scikit-surgeryvtk.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryvtk/) |
+[scikit-surgerycalibration](https://github.com/UCL/scikit-surgerycalibration) | Camera and pointer calibration | [Yes](https://scikit-surgerycalibration.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerycalibration/) |
+| [scikit-surgerynditracker](https://github.com/UCL/scikit-surgerynditracker) | Library for NDI trackers | [Yes](https://readthedocs.org/projects/scikit-surgerynditracker/) | [Yes](https://pypi.org/project/scikit-surgerynditracker/) |
+| [scikit-surgeryarucotracker](github.com/UCL/scikit-surgeryarucotracker) | Library for ArUco trackers | [Yes](https://readthedocs.org/projects/scikit-surgeryarucotracker/) | [Yes](https://pypi.org/project/scikit-surgeryarucotracker/) | 
+| [scikit-surgerytrackervisualisation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerytrackervisualisation) | Live visualisation for surgerytrackers | [Yes](https://scikit-surgerytrackervisualisation.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgerytrackervisualisation/) | 
+| [scikit-surgerybk](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerybk) | Library for communicating with BK Ultrasound scanners | No | [yes](https://pypi.org/project/scikit-surgerybk/) |
+| [scikit-surgeryutils](https://github.com/UCL/scikit-surgeryutils) | Various video apps, render apps | [Yes](https://scikit-surgeryutils.readthedocs.io/en/latest/) | [Yes](https://pypi.org/project/scikit-surgeryutils/) | 
 | [scikit-surgerybard](https://github.com/UCL/scikit-surgerybard) | Basic Augmented Reality Demo (BARD) | No | No | No |
-| [SnappySonic](https://github.com/UCL/snappysonic/) | Ultrasound acquisition replay simulator | [yes](https://snappysonic.readthedocs.io/en/latest/?badge=latest) | [yes](https://pypi.org/project/snappysonic/) | No |
-| [scikit-surgerydavinci](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerydavinci) | DaVinci overlay app | [Yes](https://readthedocs.org/projects/scikit-surgery-davinci/) | [Yes](https://pypi.org/project/scikit-surgerydavinci/) | No |
-| [scikit-surgery-evaluation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-evaluation) | Application for surgical skills evaluation | [Yes](https://scikit-surgery-evaluation.readthedocs.io/en/latest) | [Yes](https://pypi.org/project/scikit-surgery-evaluation/) | No |
-| [scikit-surgery-sphere-fitting](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-sphere-fitting) | Fits sphere to VTK data, example module from tutorial 2 | [Yes](https://readthedocs.org/projects/scikit-surgery-sphere-fitting/) | [Yes](https://pypi.org/project/scikit-surgery-sphere-fitting/) | No |
-| [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | No |
-| [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgerypclcpp/) | No |
-| [scikit-surgerygpucpp](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerygpucpp) | GPU functions, in C++, wrapped in Python. | No | No | No |
-| [scikit-surgeryspeech](https://github.com/UCL/scikit-surgeryspeech) | Speech services for image-guided surgery | No (due to porcupine) | [Yes](https://pypi.org/project/scikit-surgeryspeech/) | No |
-| [scikit-surgerytf](https://github.com/UCL/scikit-surgerytf) | Tensor flow examples and utilities for image-guided surgery | No | No | No |
-| [scikit-surgerysurfacematch](https://github.com/UCL/scikit-surgerysurfacematch) | Library for registering 3D point clouds to 2D video | Yes | Yes | N/A |
-| [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | N/A |
-| [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | N/A |
+| [SnappySonic](https://github.com/UCL/snappysonic/) | Ultrasound acquisition replay simulator | [yes](https://snappysonic.readthedocs.io/en/latest/?badge=latest) | [yes](https://pypi.org/project/snappysonic/) |
+| [scikit-surgerydavinci](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerydavinci) | DaVinci overlay app | [Yes](https://readthedocs.org/projects/scikit-surgery-davinci/) | [Yes](https://pypi.org/project/scikit-surgerydavinci/) | 
+| [scikit-surgery-evaluation](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-evaluation) | Application for surgical skills evaluation | [Yes](https://scikit-surgery-evaluation.readthedocs.io/en/latest) | [Yes](https://pypi.org/project/scikit-surgery-evaluation/) | 
+| [scikit-surgery-sphere-fitting](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgery-sphere-fitting) | Fits sphere to VTK data, example module from tutorial 2 | [Yes](https://readthedocs.org/projects/scikit-surgery-sphere-fitting/) | [Yes](https://pypi.org/project/scikit-surgery-sphere-fitting/) |
+| [scikit-surgeryopencvcpp](https://github.com/UCL/scikit-surgeryopencvcpp) | OpenCV functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgeryopencvcpp/) | 
+| [scikit-surgerypclcpp](https://github.com/UCL/scikit-surgerypclcpp) | PCL functions, in C++, wrapped in Python. | No | [Yes](https://pypi.org/project/scikit-surgerypclcpp/) | 
+| [scikit-surgerygpucpp](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/scikit-surgerygpucpp) | GPU functions, in C++, wrapped in Python. | No | No | 
+| [scikit-surgeryspeech](https://github.com/UCL/scikit-surgeryspeech) | Speech services for image-guided surgery | No (due to porcupine) | [Yes](https://pypi.org/project/scikit-surgeryspeech/) | 
+| [scikit-surgerytf](https://github.com/UCL/scikit-surgerytf) | Tensor flow examples and utilities for image-guided surgery | No | No | 
+| [scikit-surgerysurfacematch](https://github.com/UCL/scikit-surgerysurfacematch) | Library for registering 3D point clouds to 2D video | Yes | Yes | 
+| [Python Template](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/PythonTemplate) | Used to generate new projects | N/A | N/A | 
+| [C++ Template](https://github.com/MattClarkson/CMakeCatchTemplate) | Used to generate new projects | N/A | N/A | 
 
 And here are links to tutorials and teaching materials.
 
-| Project | Notes | ReadTheDocs | Public PyPi | Internal PyPi |
-| ------- | ----- | ----------- | ----------- | ------------- |
-| [SciKit-Surgery Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | N/A |
-| [SciKit-Surgery Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPi  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A | N/A |
-| [SciKit-Surgery Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | N/A |
+| Project | Notes | ReadTheDocs | Public PyPi |
+| ------- | ----- | ----------- | ----------- | 
+| [SciKit-Surgery Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | 
+| [SciKit-Surgery Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPi  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A |
+| [SciKit-Surgery Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | 
 
 ## Aim: SNAPPY is Not a Platform with PYthon
 
