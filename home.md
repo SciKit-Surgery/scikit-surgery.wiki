@@ -1,6 +1,5 @@
-<!--
 # SciKit Surgery: Compact Libraries for Surgical Navigation
--->
+
 SciKit-Surgery is a collection of software developed by the Wellcome EPSRC Centre for Surgical Interventions and Sciences (WEISS). The aim of SciKit-Surgery software echos the aims of WEISS; to accelerate the translation of surgical research to clinical use. 
 
 ## Delivered Packages
