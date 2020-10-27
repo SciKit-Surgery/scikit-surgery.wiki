@@ -53,7 +53,7 @@ The module reference should contain an entry for every .py file in the module.
 If there are logical groupings of modules into useful categories, RST headings/subheadings can be used, but should be consistent with existing libraries, to avoid sphinx build problems:
 
     Heading 1
-    =========
+    ^^^^^^^^^
 
     Subheading 1
     ------------
@@ -65,10 +65,10 @@ If there are logical groupings of modules into useful categories, RST headings/s
         module details.....
 
     Heading 2
-    =========
+    ^^^^^^^^^
         module details....
 
     Heading 3
-    =========
+    ^^^^^^^^^
 
 **Note** The reason we have to use the `.. features-start` strings is due to GitHub not processing the `include::` durective in .rst files, for security purposes. If this was possible, we could have a separate features.rst file, and use `include::` in both README.rst and docs/index.rst.
