@@ -36,9 +36,8 @@ And here are links to tutorials and teaching materials.
 
 | Project | Notes | ReadTheDocs | Public PyPI |
 | ------- | ----- | ----------- | ----------- | 
-| [SciKit-Surgery Tutorial 01](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/SNAPPYTutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | 
-| [SciKit-Surgery Tutorial 02](https://weisslab.cs.ucl.ac.uk/WEISS/SoftwareRepositories/SNAPPY/snappytutorial02) | Implement, document, test, and publish your work to PyPI  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A |
-| [SciKit-Surgery Workshop 01](https://weisslab.cs.ucl.ac.uk/StephenThompson/snappyworkshop01) | Slides from the first SNAPPY workshop and tutorial. | N/A | N/A | 
+| [SciKit-Surgery Tutorial 01](https://github.com/UCL/scikit-surgerytutorial01) | Build a simple augmented reality application | [Yes](https://snappytutorial01.readthedocs.io/en/latest/) | N/A | 
+| [SciKit-Surgery Tutorial 02](https://github.com/UCL/scikit-surgerytutorial01) | Implement, document, test, and publish your work to PyPI  | [Yes](https://snappytutorial02.readthedocs.io/en/latest/) | N/A |
 
 ## Aim: SNAPPY is Not a Platform with PYthon
 
